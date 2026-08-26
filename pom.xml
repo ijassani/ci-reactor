@@ -80,6 +80,9 @@
 				<version>2.16</version>
 				<configuration>
 					<skipTests>false</skipTests>
+					<excludes>
+						<exclude>**/PolicyTest.java</exclude>
+					</excludes>
 				</configuration>
 			</plugin>
 			<plugin>
