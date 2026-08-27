@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.alchemain.rx.examples.MockitoExamplesTest" time="0.133" tests="5" errors="0" skipped="0" failures="0">
+<testsuite name="com.alchemain.rx.examples.MockitoExamplesTest" time="0.134" tests="5" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="java.vm.version" value="11.0.27+6-LTS"/>
     <property name="sun.boot.library.path" value="/opt/sdkman/candidates/java/11.0.27.fx-zulu/lib"/>
     <property name="jdk.vendor.version" value="Zulu11.80+21-CA"/>
-    <property name="maven.multiModuleProjectDirectory" value="/home/felixbot/felix/work/d63ab70d-e966-4821-b4c9-89b5e3773c39/ijassani/ci-reactor"/>
+    <property name="maven.multiModuleProjectDirectory" value="/home/felixbot/felix/work/6d7f1de4-3b87-47ce-8f1d-9c3250cf0e09/ijassani/ci-reactor"/>
     <property name="java.vm.vendor" value="Azul Systems, Inc."/>
     <property name="java.vendor.url" value="http://www.azul.com/"/>
     <property name="guice.disable.misplaced.annotation.check" value="true"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="user.dir" value="/home/felixbot/felix/work/d63ab70d-e966-4821-b4c9-89b5e3773c39/ijassani/ci-reactor"/>
+    <property name="user.dir" value="/home/felixbot/felix/work/6d7f1de4-3b87-47ce-8f1d-9c3250cf0e09/ijassani/ci-reactor"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="checkstyle.skip" value="true"/>
     <property name="java.runtime.version" value="11.0.27+6-LTS"/>
@@ -66,9 +66,9 @@
     <property name="java.vendor.version" value="Zulu11.80+21-CA"/>
     <property name="sun.cpu.isalist" value=""/>
   </properties>
-  <testcase name="demonstrateStubbing" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.124"/>
-  <testcase name="demonstrateVerification" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.005"/>
-  <testcase name="demonstrateBasicMocking" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0"/>
-  <testcase name="demonstrateMockingServiceClass" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.004"/>
-  <testcase name="demonstrateArgumentMatchers" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0"/>
+  <testcase name="demonstrateStubbing" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.125"/>
+  <testcase name="demonstrateVerification" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.004"/>
+  <testcase name="demonstrateBasicMocking" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.001"/>
+  <testcase name="demonstrateMockingServiceClass" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.003"/>
+  <testcase name="demonstrateArgumentMatchers" classname="com.alchemain.rx.examples.MockitoExamplesTest" time="0.001"/>
 </testsuite>
