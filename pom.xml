@@ -27,6 +27,7 @@
 		<logback-version>1.5.32</logback-version>
 		<slf4j-version>2.0.17</slf4j-version>
 		<mongo-driver-version>2.11.3</mongo-driver-version>
+		<log4j-version>2.26.1</log4j-version>
 	</properties>
 
 	<reporting>
@@ -95,6 +96,21 @@
 			</plugin>
 		</plugins>
 	</build>
+
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>org.apache.logging.log4j</groupId>
+				<artifactId>log4j-api</artifactId>
+				<version>${log4j-version}</version>
+			</dependency>
+			<dependency>
+				<groupId>org.apache.logging.log4j</groupId>
+				<artifactId>log4j-core</artifactId>
+				<version>${log4j-version}</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
 
 	<dependencies>
 		<dependency>
